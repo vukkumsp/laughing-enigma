@@ -21,4 +21,9 @@ public class AsyncConfiguration {
     public Semaphore emailSemaphore() {
         return new Semaphore(10);
     }
+
+    @Bean
+    public Semaphore emailAdmissionSemaphore() {
+        return new Semaphore(20);
+    }
 }

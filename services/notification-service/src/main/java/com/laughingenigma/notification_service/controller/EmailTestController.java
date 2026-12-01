@@ -1,10 +1,9 @@
 package com.laughingenigma.notification_service.controller;
 
-import com.laughingenigma.notification_service.email.EmailSender;
 import com.laughingenigma.notification_service.kafka.event.EventDetails;
 import com.laughingenigma.notification_service.kafka.event.RegistrationCompletedPayload;
 import com.laughingenigma.notification_service.kafka.event.RegistrationFailedPayload;
-import com.laughingenigma.notification_service.service.EmailNotificationService;
+import com.laughingenigma.notification_service.service.AsyncEmailNotificationWorker;
 import org.springframework.context.annotation.Profile;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -18,9 +17,9 @@ import java.time.Instant;
 @RequestMapping("/api/v1/test/email")
 @Profile("dev")
 public class EmailTestController {
-    private final EmailNotificationService emailNotificationService;
+    private final AsyncEmailNotificationWorker emailNotificationService;
 
-    public EmailTestController(EmailNotificationService emailNotificationService) {
+    public EmailTestController(AsyncEmailNotificationWorker emailNotificationService) {
         this.emailNotificationService = emailNotificationService;
     }
 

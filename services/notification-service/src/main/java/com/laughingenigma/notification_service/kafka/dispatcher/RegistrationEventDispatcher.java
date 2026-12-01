@@ -2,10 +2,10 @@ package com.laughingenigma.notification_service.kafka.dispatcher;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.laughingenigma.notification_service.config.KafkaConfig;
-import com.laughingenigma.notification_service.email.EmailSender;
 import com.laughingenigma.notification_service.kafka.event.RegistrationCompletedPayload;
 import com.laughingenigma.notification_service.kafka.event.RegistrationEvent;
 import com.laughingenigma.notification_service.kafka.event.RegistrationFailedPayload;
+import com.laughingenigma.notification_service.service.AsyncEmailNotificationWorker;
 import com.laughingenigma.notification_service.service.EmailNotificationService;
 import org.springframework.stereotype.Component;
 

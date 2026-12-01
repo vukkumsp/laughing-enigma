@@ -15,6 +15,8 @@ public class RegistrationEventConsumer {
     }
 
     @KafkaListener(
+            id = KafkaConfig.REGISTRATION_EVENTS_CONSUMER_ID,
+            containerFactory = "notificationKafkaListenerContainerFactory",
             topics = KafkaConfig.REGISTRATION_EVENTS_TOPIC,
             groupId = KafkaConfig.NOTIFICATION_SERVICE_GROUP_ID
     )
