@@ -591,6 +591,7 @@ public class RegistrationSaga {
         outboxMessageRepository.save(kafkaOutboxMessage);
     }
 
+    @Transactional
     public void handleCustomerBookingStatusUpdateResponse(CustomerBookingStatusUpdateResponse response) {
         //
         SagaInstance sagaI = sagaInstanceRepository

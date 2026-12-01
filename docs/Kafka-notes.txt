@@ -1,0 +1,42 @@
+Kafka Sample Message:
+
+{
+  "eventId" : "92d38abc-46ae-4760-ac1c-e90818c8cdea",
+  "eventType" : "RegistrationCompleted",
+  "eventVersion" : 1,
+  "occurredAt" : 1796113007.811125592,
+  "source" : "saga_orchestrator",
+  "payload" : {
+    "payloadType" : "RegistrationCompleted",
+    "registrationId" : "1a9b4f74-398e-4216-8fea-899b83c4da42",
+    "userId" : "tester",
+    "email" : "tester@test.com",
+    "event" : {
+      "eventId" : 3,
+      "name" : "Product Makers Community Day",
+      "startTime" : 1821862800.000000000,
+      "endTime" : 1796113007.810942252
+    }
+  }
+}
+
+{
+  "eventId" : "92d38abc-46ae-4760-ac1c-e90818c8cdea",
+  "eventType" : "RegistrationFailed",
+  "eventVersion" : 1,
+  "occurredAt" : 1796113007.811125592,
+  "source" : "saga_orchestrator",
+  "payload" : {
+    "payloadType" : "RegistrationFailed",
+    "registrationId" : "1a9b4f74-398e-4216-8fea-899b83c4da42",
+    "userId" : "tester",
+    "email" : "tester@test.com",
+    "reason": "Payment Failed",
+    "event" : {
+      "eventId" : 3,
+      "name" : "Product Makers Community Day",
+      "startTime" : 1821862800.000000000,
+      "endTime" : 1796113007.810942252
+    }
+  }
+}
